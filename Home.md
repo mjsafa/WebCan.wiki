@@ -14,6 +14,8 @@ Event parameters:
 *  **imageIndex**
 *  **response**: response data from upload server
 
+***
+
 ### uploadImageError
 Called when Upload of one of images failed.
 
