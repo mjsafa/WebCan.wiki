@@ -11,7 +11,7 @@ method params:
  name | value 
  --- | --- 
  uploadUrl(optional) | url for upload server (WebCan.Options.uploadUrl will be used if not specified)
- uploadType | - Type of upload to be separated images('SINGLE_IMAGES')<br/> -multiPage Tiff('MULTI_PAGE_TIFF') <br/> - PDF('PDF')
+ uploadType | - separated images : **'SINGLE_IMAGES'** <br/> - Multi Page Tiff: **'MULTI_PAGE_TIFF'** <br/> - PDF: **'PDF'**
 
 
 
