@@ -34,5 +34,13 @@ Event parameters:
 *  **requestKey**
 *  **imageIndex**
 *  **percentage:** uploaded percentage
+
 ***
 
+### uploadAllImagesSuccessful
+Called when all images are uploaded successfully.
+
+Event parameters:
+*  **requestKey**
+
+***
