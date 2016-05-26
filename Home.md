@@ -14,6 +14,14 @@ Event parameters:
 *  **imageIndex**
 *  **response**: response data from upload server
 
+### uploadImageError
+Called when Upload of one of images failed.
+
+Event parameters:
+*  **requestKey**
+*  **imageIndex**
+*  **errorCode**: Response Error code from server
+*  **response:** Response from upload server
 
 ***
 
@@ -24,3 +32,5 @@ Event parameters:
 *  **requestKey**
 *  **imageIndex**
 *  **percentage:** uploaded percentage
+***
+
