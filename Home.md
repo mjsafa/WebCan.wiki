@@ -56,3 +56,26 @@ Event parameters:
 *  **requestKey**
 
 ***
+
+### uploadImageStarted
+Called when image uplaod started
+
+Event parameters:
+*  **requestKey**
+*  **imageIndex**
+***
+
+### uploadImageCompleted
+Called when image uplaod started
+
+Event parameters:
+*  **requestKey**
+*  **imageIndex**
+***
+
+### uploadAllImagesStarted
+Called when image uplaod started
+
+Event parameters:
+*  **requestKey**
+***
