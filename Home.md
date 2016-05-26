@@ -63,6 +63,7 @@ Called when image uplaod started
 Event parameters:
 *  **requestKey**
 *  **imageIndex**
+
 ***
 
 ### uploadImageCompleted
@@ -71,6 +72,7 @@ Called when image upload completed (whether with error or success result)
 Event parameters:
 *  **requestKey**
 *  **imageIndex**
+
 ***
 
 ### uploadAllImagesStarted
@@ -78,6 +80,7 @@ Called when upload of all images started
 
 Event parameters:
 *  **requestKey**
+
 ***
 
 ### uploadAllImagesCompleted
