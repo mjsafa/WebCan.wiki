@@ -66,7 +66,7 @@ Event parameters:
 ***
 
 ### uploadImageCompleted
-Called when image uplaod started
+Called when image upload completed (whether with error or success result)
 
 Event parameters:
 *  **requestKey**
@@ -74,8 +74,16 @@ Event parameters:
 ***
 
 ### uploadAllImagesStarted
-Called when image uplaod started
+Called when upload of all images started
 
 Event parameters:
 *  **requestKey**
+***
+
+### uploadAllImagesCompleted
+Called when upload of all images completed (whether with error or success result)
+
+Event parameters:
+*  **requestKey**
+
 ***
