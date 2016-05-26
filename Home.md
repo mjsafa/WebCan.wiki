@@ -12,3 +12,4 @@ Called when one image is successfully uploaded to upload url specified in WebCan
 params
 *  requestKey
 *  imageIndex
+*  response: response data from upload server
