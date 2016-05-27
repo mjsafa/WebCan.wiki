@@ -135,3 +135,9 @@ Event Params:
 * **requestKey**
 
 ***
+
+###addAllImagesToMultiPageTiffStarted
+Called when a request to start to add all images to multipage tiff is sent
+
+Event Params:
+* **requestKey**
