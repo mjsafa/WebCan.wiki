@@ -90,3 +90,37 @@ Event parameters:
 *  **requestKey**
 
 ***
+
+###addImageToMultiPageTiffSuccessful
+Called when one image is successfully added to multipage tiff file.
+
+Event Params:
+* **requestKey**
+* **imageIndex**
+
+***
+
+###addImageToMultiPageTiffError
+Called when one image could not be added to multipage tiff file
+
+Event Params:
+* **requestKey**
+* **imageIndex**
+
+***
+
+###addAllToMultiPageTiffSuccessful
+Called when one image is successfully added to multipage tiff file.
+
+Event Params:
+* **requestKey**
+
+***
+
+###addAllToMultiPageTiffCompleted
+Called when request to add all images to multipage tiff is completed (whether Succeed or failed)
+
+Event Params:
+* **requestKey**
+
+***
