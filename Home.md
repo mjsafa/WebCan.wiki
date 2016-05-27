@@ -141,3 +141,14 @@ Called when a request to start to add all images to multipage tiff is sent
 
 Event Params:
 * **requestKey**
+
+***
+
+###saveImageSuccessful
+Called After image is saved to file successfully (after rotate and crop).
+
+Event Params:
+* imageIndex
+* requestKey
+
+***
