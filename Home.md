@@ -106,6 +106,17 @@ Called when one image could not be added to multipage tiff file
 Event Params:
 * **requestKey**
 * **imageIndex**
+* **errorCode**
+
+***
+
+###addImageToMultiPageTiffCompleted
+Called when one image could not be added to multipage tiff file
+
+Event Params:
+* **requestKey**
+* **imageIndex**
+* **errorCode** (only if operation is failed)
 
 ***
 
