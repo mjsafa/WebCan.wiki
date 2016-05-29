@@ -18,3 +18,10 @@ Url for upload service
 
 ###uploadParams
 This Object specify custom params to set in upload request.
+
+###uploadSequenceType
+For 'SINGLE_PAGE' upload type specifies how to send individual images:
+
+* **'ASYNC'** : sends all images asynchronously (not yet implemented)
+* **'SEQUENCE'** : sends images one after another
+* **'ONE_REQUEST'** : sends all images in one large request
