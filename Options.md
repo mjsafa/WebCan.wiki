@@ -9,3 +9,12 @@ Specify default Image Format for scan (JPG, TIFF, etc.)
 ---
 
 ##Upload Params
+
+###uploadParamName
+The Parameter name of the file in upload request
+
+###uploadUrl
+Url for upload service
+
+###uploadParams
+This Object specify custom params to set in upload request.
