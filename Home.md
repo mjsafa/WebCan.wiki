@@ -91,6 +91,14 @@ Event parameters:
 
 ***
 
+###uploadAllImagesError
+
+* **requestKey**
+* **uploadOptions**
+* **imageIndex:** which image's upload failed.
+
+***
+
 ###addImageToMultiPageTiffSuccessful
 Called when one image is successfully added to multipage tiff file.
 
