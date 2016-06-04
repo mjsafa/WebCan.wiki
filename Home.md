@@ -18,6 +18,16 @@ method params:
 
 # EVENTS
 
+
+##Scan Events
+
+##scanCompleted
+fired when a scan process is completed (every)
+Params:
+* **scanResult:** represents an object of type: "webcan.capture.scan.model.ScanResult"
+
+##Upload Events
+
 ### uploadImageSuccessful
 Called when one image is successfully uploaded to upload url specified in WebCan options.
 
