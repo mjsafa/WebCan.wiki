@@ -24,7 +24,10 @@ method params:
 ##scanCompleted
 fired when a scan process is completed.
 Params:
-* **scanResult:** represents an object of type: "webcan.capture.scan.model.ScanResult"
+* **result:** represents an object of type: "webcan.capture.scan.model.ScanResult"
+
+
+*** 
 
 ##Upload Events
 
